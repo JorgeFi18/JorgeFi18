@@ -1,0 +1,189 @@
+{
+  "headline": {
+    "name": "Jorge Figueroa",
+    "title_en": "Engineering Leadership · Architecture · Speaker",
+    "title_es": "Liderazgo de Ingeniería · Arquitectura · Speaker",
+    "tagline_en": "From the storefront to the agents: 10+ years building web products, distributed backend architectures (Node.js, Go, Python, .NET), and driving AI & MCP adoption.",
+    "tagline_es": "Del storefront a los agentes: +10 años construyendo productos web, arquitectura backend (Node.js, Go, Python, .NET) e impulsando adopción de IA y MCP.",
+    "location": "Guatemala City, Guatemala 🇬🇹"
+  },
+  "about": {
+    "bio_en": "More than 10 years building web products with backend architecture in Node.js, Go, Python, and .NET. I lead engineering teams aligning goals across product, design, and operations, take system architecture from diagram to production with performance and cost diagnosis, and drive AI adoption — sharing what I learn as a speaker and tech content creator.",
+    "bio_es": "Más de 10 años construyendo productos web con backend en Node.js, Go, Python y .NET. Lidero equipos alineando objetivos con producto, diseño y operaciones, llevo la arquitectura del diagrama a producción con diagnóstico de rendimiento y costos, e impulso la adopción de IA — compartiendo lo aprendido como speaker y divulgador.",
+    "current_work_en": "Technical Lead at Itti (Aug 2025 — Present): Leading a headless ecommerce architecture on Next.js multi-zone, Node.js BFF, Go microservices, and Python serverless processes. Driving AI & Developer Experience (DX) through MCP workshops (DevTools & Checkmarx), AI-assisted PR reviews, templates with skills & rules, Spec-Driven Development (SDD), Claude Code, and integrating Gemini, OpenAI, and Anthropic models.",
+    "current_work_es": "Líder Técnico en Itti (Ago 2025 — Actualidad): Liderando un ecommerce headless en Next.js con multi-zone, BFF en Node.js, microservicios en Go y procesos serverless en Python. Impulsando IA y Developer Experience (DX) mediante talleres de MCP (DevTools y Checkmarx), revisión de PRs con IA, templates con skills y rules, desarrollo guiado por especificaciones (SDD), Claude Code e integración de modelos de Gemini, OpenAI y Anthropic.",
+    "current_focus": [
+      "Headless Ecommerce Architecture (Next.js Multi-Zone, Node.js BFF, Go Microservices)",
+      "AI Engineering & Developer Experience (MCP, Agentic Workflows, Skills & Rules, Spec-Driven Development / SDD, AI PR Reviews)",
+      "LLM Product Integration (Gemini, OpenAI, Anthropic, AWS Bedrock, Claude Code)",
+      "Engineering Leadership & Cloud Architecture (Performance, Cost Diagnosis, Distributed Systems)"
+    ],
+    "differentiators_en": [
+      "10+ years track record across Itti (Technical Lead), Cliengo (Solutions & Frontend Architect), TELUS International, Master Development, and Viaro Networks",
+      "Team leadership: aligning individual goals, mentoring, and cross-functional coordination across Product, Design, and Operations",
+      "Architecture from diagram to production: Microfrontends (Module Federation), BFFs, Go/Python/.NET microservices, and serverless systems",
+      "Active speaker at AWS Community Day Guatemala & tech content creator on TikTok (@jorgefi_dev)"
+    ],
+    "differentiators_es": [
+      "+10 años de trayectoria en Itti (Líder Técnico), Cliengo (Solutions & Frontend Architect), TELUS International, Master Development y Viaro Networks",
+      "Liderazgo de equipos: alineación de objetivos individuales, mentoría y coordinación con Producto, Diseño y Operaciones",
+      "Arquitectura del diagrama a producción: Microfrontends (Module Federation), BFF, microservicios en Go/Python/.NET y soluciones serverless",
+      "Speaker activo en AWS Community Day Guatemala y divulgador tecnológico en TikTok (@jorgefi_dev)"
+    ]
+  },
+  "tech_stack": {
+    "languages_and_core": [
+      "TypeScript",
+      "JavaScript",
+      "Go",
+      "Python",
+      "C# / .NET",
+      "SQL"
+    ],
+    "frontend_and_mobile": [
+      "Next.js (Multi-Zone)",
+      "React",
+      "Module Federation (Microfrontends)",
+      "Vue.js",
+      "Angular"
+    ],
+    "backend_and_architecture": [
+      "Node.js (BFF / Express)",
+      "Go Microservices",
+      "Python (FastAPI, Flask, Django)",
+      ".NET (ASP.NET Core, Entity Framework)",
+      "Distributed Systems",
+      "PostgreSQL",
+      "Redis",
+      "MySQL",
+      "MongoDB"
+    ],
+    "cloud_devops_and_ai": [
+      "MCP (Model Context Protocol)",
+      "Gemini",
+      "OpenAI",
+      "Anthropic / Claude",
+      "Claude Code",
+      "Spec-Driven Development (SDD)",
+      "AWS (Lambda, Bedrock, Amplify, API Gateway, App Runner, S3)",
+      "SST (Serverless Stack / IaC)",
+      "Azure Databases",
+      "CI/CD"
+    ]
+  },
+  "featured_projects_or_achievements": [
+    {
+      "name": "Itti — Headless Ecommerce & Distributed Architecture (2025 — Present)",
+      "description_en": "Storefront separated from backend using Next.js multi-zone, a Node.js BFF, Go microservices, and Python serverless scripts. Architecture defined from diagram to production with continuous performance and cost diagnosis.",
+      "description_es": "Storefront separado del backend con Next.js multi-zone, BFF en Node.js, microservicios en Go y procesos serverless en Python. Arquitectura llevada del diagrama a producción con diagnóstico continuo de rendimiento y costos.",
+      "tech": [
+        "Next.js Multi-Zone",
+        "Node.js BFF",
+        "Go",
+        "Python",
+        "PostgreSQL",
+        "Redis"
+      ],
+      "url": "https://www.jorgefi.site/en#projects"
+    },
+    {
+      "name": "AI Adoption & Developer Experience (DX) Enablement",
+      "description_en": "Researching and enabling teams to automate workflows with MCP (DevTools, Checkmarx), AI-assisted PR reviews, reusable templates with skills and rules, and Spec-Driven Development (SDD), while integrating Gemini, OpenAI, and Anthropic models into production.",
+      "description_es": "Investigación y habilitación de equipos para automatizar flujos con MCP (DevTools, Checkmarx), revisión de PRs con IA, templates con skills y rules, y desarrollo guiado por especificaciones (SDD), integrando Gemini, OpenAI y Anthropic en producto.",
+      "tech": [
+        "MCP",
+        "Gemini",
+        "OpenAI",
+        "Anthropic",
+        "Claude Code",
+        "SDD"
+      ],
+      "url": "https://www.jorgefi.site/en#projects"
+    },
+    {
+      "name": "Cliengo — Microfrontends & Serverless Architecture (2021 — 2025)",
+      "description_en": "Transitioned frontend architecture to microfrontends using Module Federation so teams could deploy independently, paired with Python/Flask microservices, serverless workloads, and AI product capabilities.",
+      "description_es": "Evolución de la arquitectura frontend a microfrontends con Module Federation para despliegues independientes por equipo, junto con microservicios en Python/Flask, arquitecturas serverless e integración de IA en el producto.",
+      "tech": [
+        "Module Federation",
+        "Microfrontends",
+        "Serverless",
+        "Python",
+        "Flask",
+        "AI"
+      ],
+      "url": "https://www.jorgefi.site/en#projects"
+    },
+    {
+      "name": "TELUS International — Homepage Personalization on telus.com (2020 — 2021)",
+      "description_en": "Built and personalized the high-traffic telus.com homepage combining React, Node.js, Contentful CMS, and analytics-driven customer segmentation focused on conversion.",
+      "description_es": "Desarrollo y personalización del home de alto tráfico de telus.com combinando React, Node.js, Contentful CMS y analítica por segmentos de clientes enfocada en conversión.",
+      "tech": [
+        "React",
+        "Node.js",
+        "Contentful",
+        "Analytics"
+      ],
+      "url": "https://www.telus.com"
+    },
+    {
+      "name": "Speaker — AWS Community Day Guatemala (2024 & 2025)",
+      "description_en": "Speaker talks at Universidad Rafael Landívar: 'Modern IaC: Build and Deploy a Serverless Architecture on AWS with SST' (Oct 2025 — TypeScript IaC, Live Lambda Development) and 'Build and Deploy Your Own Generative AI Chatbot with Amazon Bedrock and Claude 3.5' (Oct 2024 — Bedrock, App Runner, API Gateway, Amplify, CI/CD).",
+      "description_es": "Charlas como speaker en Universidad Rafael Landívar: 'IaC: Crea y despliega una arquitectura serverless en AWS con SST' (Oct 2025 — TypeScript tipado, Live Lambda Development) y 'Crea un chatbot con AWS Bedrock y Claude' (Oct 2024 — Amazon Bedrock, Claude 3.5, App Runner, API Gateway, Amplify, CI/CD).",
+      "tech": [
+        "AWS",
+        "SST",
+        "IaC",
+        "Amazon Bedrock",
+        "Claude 3.5",
+        "AWS Lambda",
+        "TypeScript"
+      ],
+      "url": "https://sessionize.com/jorge-figueroa-gt/"
+    }
+  ],
+  "contact_and_links": [
+    {
+      "platform": "Portfolio (EN)",
+      "label": "jorgefi.site/en",
+      "url": "https://www.jorgefi.site/en"
+    },
+    {
+      "platform": "Portafolio (ES)",
+      "label": "jorgefi.site/es",
+      "url": "https://www.jorgefi.site/es"
+    },
+    {
+      "platform": "LinkedIn",
+      "label": "in/jorge-figueroa-gt",
+      "url": "https://www.linkedin.com/in/jorge-figueroa-gt/"
+    },
+    {
+      "platform": "Sessionize (Speaker Profile)",
+      "label": "jorge-figueroa-gt",
+      "url": "https://sessionize.com/jorge-figueroa-gt/"
+    },
+    {
+      "platform": "TikTok",
+      "label": "@jorgefi_dev",
+      "url": "https://www.tiktok.com/@jorgefi_dev"
+    },
+    {
+      "platform": "X (Twitter)",
+      "label": "@JorgeFi18",
+      "url": "https://x.com/JorgeFi18"
+    },
+    {
+      "platform": "Email",
+      "label": "jorgefigueroa1897@gmail.com",
+      "url": "mailto:jorgefigueroa1897@gmail.com"
+    }
+  ],
+  "visual_preferences": {
+    "default_language": "en",
+    "secondary_language": "es",
+    "tone": "Pragmatic, technical, architectural, and high-impact (Engineering Leadership, Architecture & AI Enablement) — open to Engineering Management, Technical Leadership, Systems Architecture, and AI Product roles.",
+    "use_shields_badges": true,
+    "include_banner_or_header": false
+  }
+}
