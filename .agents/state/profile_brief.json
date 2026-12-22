@@ -1,8 +1,8 @@
 {
   "headline": {
     "name": "Jorge Figueroa",
-    "title_en": "Engineering Leadership · Architecture · Speaker",
-    "title_es": "Liderazgo de Ingeniería · Arquitectura · Speaker",
+    "title_en": "Senior AI Software Engineer · Software Architect",
+    "title_es": "Senior AI Software Engineer · Software Architect",
     "tagline_en": "From the storefront to the agents: 10+ years building web products, distributed backend architectures (Node.js, Go, Python, .NET), and driving AI & MCP adoption.",
     "tagline_es": "Del storefront a los agentes: +10 años construyendo productos web, arquitectura backend (Node.js, Go, Python, .NET) e impulsando adopción de IA y MCP.",
     "location": "Guatemala City, Guatemala 🇬🇹"
@@ -72,6 +72,49 @@
     ]
   },
   "featured_projects_or_achievements": [
+    {
+      "name": "AI-powered marketplace moderation (Itti)",
+      "description_en": "Designed and helped implement an LLM moderation pipeline that reduced manual operational workload by approximately 80%.",
+      "description_es": "Diseñó y ayudó a implementar un pipeline de moderación con LLMs que redujo la carga operativa manual en aproximadamente 80%.",
+      "tech": [
+        "Python",
+        "AWS Lambda",
+        "LLMs"
+      ],
+      "url": "https://www.jorgefi.site/en#projects"
+    },
+    {
+      "name": "Headless e-commerce from scratch (Itti)",
+      "description_en": "Led a 12-person cross-functional squad; first production version in approximately five months.",
+      "description_es": "Lideró un squad multidisciplinario de 12 personas; primera versión en producción en aproximadamente cinco meses.",
+      "tech": [
+        "Next.js",
+        "Node.js BFF",
+        "Go"
+      ],
+      "url": "https://www.jorgefi.site/en#projects"
+    },
+    {
+      "name": "AI Copilot (Cliengo)",
+      "description_en": "Took the initiative from customer discovery to production rollout; generated subscription upgrades and paid add-on adoption.",
+      "description_es": "Llevó la iniciativa desde el descubrimiento con clientes hasta producción; generó upgrades de suscripción y adopción de add-ons.",
+      "tech": [
+        "TypeScript",
+        "AWS Lambda",
+        "Vercel AI SDK"
+      ],
+      "url": "https://www.cliengo.com/ia-copilot-chatbots"
+    },
+    {
+      "name": "React microfrontends (Cliengo)",
+      "description_en": "Led the migration to Module Federation, doubling deployment frequency. Mentored eight frontend engineers.",
+      "description_es": "Lideró la migración a Module Federation, duplicando la frecuencia de despliegue. Mentor de ocho ingenieros frontend.",
+      "tech": [
+        "React",
+        "Module Federation"
+      ],
+      "url": "https://www.jorgefi.site/en#projects"
+    },
     {
       "name": "Itti — Headless Ecommerce & Distributed Architecture (2025 — Present)",
       "description_en": "Storefront separated from backend using Next.js multi-zone, a Node.js BFF, Go microservices, and Python serverless scripts. Architecture defined from diagram to production with continuous performance and cost diagnosis.",
@@ -182,7 +225,7 @@
   "visual_preferences": {
     "default_language": "en",
     "secondary_language": "es",
-    "tone": "Pragmatic, technical, architectural, and high-impact (Engineering Leadership, Architecture & AI Enablement) — open to Engineering Management, Technical Leadership, Systems Architecture, and AI Product roles.",
+    "tone": "Personal, first-person and concise; problem-to-result stories. Must not read like a CV: no job timeline, no tech tables, no badge walls.",
     "use_shields_badges": true,
     "include_banner_or_header": false
   }
